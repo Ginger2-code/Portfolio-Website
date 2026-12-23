@@ -2,6 +2,9 @@
 
 A responsive personal portfolio website built from scratch with **HTML, CSS, and JavaScript**. It showcases who I am, my projects, services, skills, and a way for visitors to get in touch.
 
+## You can click this link to see what my project look like
+https://portfolio-website-six-pi-70.vercel.app/
+
 🔗 **Live demo:** _add your deployed link here (e.g. GitHub Pages, Netlify, Vercel)_
 
 ## Preview
